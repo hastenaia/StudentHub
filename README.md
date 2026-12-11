@@ -1,5 +1,6 @@
 # StudentHub
 
+#something something
 Your all-in-one student management platform: courses, schedules, tasks,
 study tools, and wellness, organized and always in sync.
 
@@ -39,19 +40,19 @@ Level Security, Storage).
 
 ## Tech stack
 
-| Layer      | Technology                                             |
-| ---------- | ------------------------------------------------------ |
-| Framework  | Next.js 16 (App Router), React 18                      |
-| Language   | TypeScript                                             |
-| Styling    | Tailwind CSS, class-variance-authority, tailwind-merge |
-| Animations | Framer Motion                                          |
-| Drag & drop | dnd-kit                                               |
-| Icons      | lucide-react                                           |
-| Forms      | react-hook-form + zod (`@hookform/resolvers`)          |
-| Backend    | Supabase (Auth, PostgreSQL, RLS, Storage)              |
-| AI         | OpenAI-compatible, Anthropic, or Google (server-side, `lib/ai/provider.ts`) |
-| Testing    | Vitest + Testing Library (jsdom)                       |
-| Linting    | ESLint (`eslint-config-next`, flat config)             |
+| Layer       | Technology                                                                  |
+| ----------- | --------------------------------------------------------------------------- |
+| Framework   | Next.js 16 (App Router), React 18                                           |
+| Language    | TypeScript                                                                  |
+| Styling     | Tailwind CSS, class-variance-authority, tailwind-merge                      |
+| Animations  | Framer Motion                                                               |
+| Drag & drop | dnd-kit                                                                     |
+| Icons       | lucide-react                                                                |
+| Forms       | react-hook-form + zod (`@hookform/resolvers`)                               |
+| Backend     | Supabase (Auth, PostgreSQL, RLS, Storage)                                   |
+| AI          | OpenAI-compatible, Anthropic, or Google (server-side, `lib/ai/provider.ts`) |
+| Testing     | Vitest + Testing Library (jsdom)                                            |
+| Linting     | ESLint (`eslint-config-next`, flat config)                                  |
 
 Exact dependency versions are pinned in `package.json` / `package-lock.json`.
 
