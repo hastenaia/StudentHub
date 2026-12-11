@@ -1,6 +1,4 @@
 # StudentHub
-
-#something something
 Your all-in-one student management platform: courses, schedules, tasks,
 study tools, and wellness, organized and always in sync.
 
